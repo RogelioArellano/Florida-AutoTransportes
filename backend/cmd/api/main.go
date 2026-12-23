@@ -84,7 +84,7 @@ func healthHandler(
 		w,
 		http.StatusOK,
 		healthResponse{
-			Status:  "ok",
+			Status:   "ok",
 			Service: "florida-api",
 		},
 	)
@@ -156,4 +156,8 @@ func writeJSON(
 	if err := json.NewEncoder(w).Encode(payload); err != nil {
 		log.Printf("Error al escribir respuesta JSON: %v", err)
 	}
+}
+
+func automatizacion() {
+	
 }
